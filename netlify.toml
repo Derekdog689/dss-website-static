@@ -13,3 +13,8 @@ for = "/*"
   form-action 'self';
   upgrade-insecure-requests;
   """
+
+[[redirects]]
+from = "/about.html"
+to = "/#about"
+status = 301

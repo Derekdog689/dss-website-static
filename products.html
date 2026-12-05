@@ -5,16 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Products | DSS Enterprises, LLC</title>
   <link rel="canonical" href="https://www.dssenterprisesusa.llc/products.html" />
-  <meta name="description" content="Digital downloads from DSS Enterprises: DIY Credit Education Toolkit, Compliance Starter Kit, and Small Business Financial Dashboard." />
+  <meta name="description" content="Reference information and order support for DSS Enterprises digital products." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Products | DSS Enterprises, LLC" />
-  <meta property="og:description" content="Digital downloads for credit education, compliance, and small business finance." />
+  <meta property="og:description" content="Reference information and order support for DSS Enterprises digital products." />
   <meta property="og:url" content="https://www.dssenterprisesusa.llc/products.html" />
-  <meta property="og:image" content="/opengraph-cover.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
 
   <style>
     body {
@@ -59,7 +55,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
       gap: 2rem;
     }
     .card {
@@ -111,22 +107,24 @@
       color: #8b949e;
     }
   </style>
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <header>
     <nav>
-      <a href="/index.html">Home</a>
-      <a href="/products.html">Products</a>
-      <a href="/about.html">About</a>
+      <a href="/">Home</a>
+      <a href="/#learn">Learn</a>
+      <a href="/products.html" aria-current="page">Products</a>
+      <a href="/#about">About</a>
       <a href="/contact.html">Contact</a>
     </nav>
   </header>
 
   <main class="hero">
-    <span class="eyebrow">Digital downloads</span>
-    <h1>Products</h1>
-    <p>Practical, compliance-minded tools to help founders strengthen credit habits, tighten execution, and see their numbers clearly.</p>
-  </main>
+
+    <h1>Product reference and order support</h1>
+    <p>Find information about previous DSS digital products or contact us about an existing order. Online ordering is paused.</p>
+    <p><a href="/#learn">Explore free credit education</a></p>
 
   <section class="container">
     <div class="grid">
@@ -134,14 +132,8 @@
       <article class="card">
         <h2>DIY Credit Education Toolkit</h2>
         <p class="muted">Guide (PDF), dispute templates, report analysis worksheet, and a budget tracker.</p>
-        <p class="price">$47</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <a href="https://docs.google.com/forms/d/10BU4EybnrGVBl89PJaUng7tsHeD3biaUeydBlSmOy00/viewform"
-             target="_blank"
-             class="btn primary">
-             Generate Cease-Communication Letter
-          </a>
-          <a class="btn ghost" href="/products/credit-toolkit.html">Learn more</a>
+          <a class="btn ghost" href="/products/credit-toolkit.html">View product details</a>
         </div>
       </article>
 
@@ -149,14 +141,8 @@
       <article class="card">
         <h2>Compliance Starter Kit</h2>
         <p class="muted">Sample SOPs, audit-readiness checklist, and an editable SOP template.</p>
-        <p class="price">$97</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <a href="https://docs.google.com/forms/d/10BU4EybnrGVBl89PJaUng7tsHeD3biaUeydBlSmOy00/viewform"
-             target="_blank"
-             class="btn primary">
-             Generate Compliance Letter
-          </a>
-          <a class="btn ghost" href="/products/compliance-starter.html">Learn more</a>
+          <a class="btn ghost" href="/products/compliance-starter.html">View product details</a>
         </div>
       </article>
 
@@ -164,22 +150,17 @@
       <article class="card">
         <h2>Small Business Financial Dashboard</h2>
         <p class="muted">Excel/Google Sheets tracker for cashflow, utilization, and simple charts.</p>
-        <p class="price">$67</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <a href="https://docs.google.com/forms/d/10BU4EybnrGVBl89PJaUng7tsHeD3biaUeydBlSmOy00/viewform"
-             target="_blank"
-             class="btn primary">
-             Generate Finance Letter
-          </a>
-          <a class="btn ghost" href="/products/finance-dashboard.html">Learn more</a>
+          <a class="btn ghost" href="/products/finance-dashboard.html">View product details</a>
         </div>
       </article>
     </div>
   </section>
+  </main>
 
   <footer>
-    <p>Educational products are not legal, tax, or financial advice. No guarantees of outcomes are made. See Terms.</p>
-    <p>&copy; 2025 DSS Enterprises, LLC. All rights reserved.</p>
+    <p>Educational products are not legal, tax, or financial advice. No guarantees of outcomes are made. See our <a href="/terms.html">Terms of Use</a>.</p>
+    <p>&copy; <span id="year">2026</span> DSS Enterprises, LLC. All rights reserved.</p>
   </footer>
 </body>
 </html>

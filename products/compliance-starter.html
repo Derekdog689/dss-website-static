@@ -12,14 +12,8 @@
   <meta property="og:title" content="Compliance Starter Kit — DSS Enterprises, LLC" />
   <meta property="og:description" content="Sample SOPs, audit checklist, and templates to run a compliant operation." />
   <meta property="og:url" content="https://www.dssenterprisesusa.llc/products/compliance-starter.html" />
-  <meta property="og:image" content="/og-cover.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
 
-  <script src="https://js.stripe.com/v3"></script>
-  <script src="/assets/checkout.js?v=2"></script>
 
   <style>
     :root {
@@ -69,7 +63,9 @@
     .navlinks a:hover { color: var(--fg); border-color: rgba(197,139,43,.45); }
     .eyebrow { display: inline-block; border: 1px solid var(--stroke); border-radius: 999px; padding: 8px 14px; color: var(--muted); }
     .eyebrow:hover { border-color: rgba(197,139,43,.45); }
+    @media (max-width: 600px) { nav { flex-wrap: wrap; } }
   </style>
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <header>
@@ -90,9 +86,8 @@
       <a href="/products.html" class="btn ghost">&larr; Back to Products</a>
       <h1>Compliance Starter Kit</h1>
       <p class="lead">Start strong with editable SOPs, audit checklists, and compliance guidance built for small businesses and transitional housing operations.</p>
-      <p class="price">$37</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <button id="buy-compliance" class="btn primary">Buy now — $37</button>
+        <a class="btn primary" href="/contact.html">Contact product support</a>
         <a class="btn ghost" href="/terms.html">Terms of Use</a>
       </div>
     </div>
@@ -125,27 +120,15 @@
           <p class="muted">No. This is an educational toolkit only. It does not constitute legal advice.</p>
         </details>
         <details><summary>How do I receive the files?</summary>
-          <p class="muted">After purchase, you'll get an email with secure download links.</p>
+          <p class="muted">For access to an existing order, contact DSS with your receipt number.</p>
         </details>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="container">© <span id="year"></span> DSS Enterprises, LLC. All rights reserved.</div>
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <div class="container">© <span id="year">2026</span> DSS Enterprises, LLC. All rights reserved.</div>
   </footer>
 
-  <script>
-    const stripe = Stripe("pk_live_51S5FCyCosND0U4N2GHkoSCSG6GtuvodFhmLiZu0d3uJRAkFTW5jBTkWJsid7FjGUcQcoIvEm0VrtAREjCIqL1T2900ttQ8reXB");
-    document.getElementById("buy-compliance").addEventListener("click", () => {
-      stripe.redirectToCheckout({
-        lineItems: [{ price: "price_1S5FpWCosND0U4N24QXBC48N", quantity: 1 }],
-        mode: "payment",
-        successUrl: "https://www.dssenterprisesusa.llc/success.html",
-        cancelUrl: "https://www.dssenterprisesusa.llc/cancel.html",
-      });
-    });
-  </script>
 </body>
 </html>

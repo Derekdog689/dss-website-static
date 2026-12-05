@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Payday Puzzle | DSS Enterprises</title>
+  <meta name="description" content="Explore how the timing of rent and a paycheck can change your cash flow.">
+  <link rel="canonical" href="https://www.dssenterprisesusa.llc/learn/payday-puzzle.html">
+  <link rel="stylesheet" href="/assets/education.css">
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/education.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="DSS Enterprises home"><span aria-hidden="true">DSS</span> Enterprises</a>
+      <nav aria-label="Main">
+        <a href="/#learn" aria-current="page">Learn</a>
+        <a href="/budget.html">Budget calculator</a>
+        <a href="/#services">Consulting</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap lesson">
+      <p class="breadcrumb"><a href="/#learn">Learning areas</a> / The Payday Puzzle</p>
+      <h1>The Payday Puzzle</h1>
+      <p class="lede">You start the month with $200. Payday is on the 10th. See how the rent date affects the money available to pay each bill.</p>
+      <p>This fictional example compares two possible rent due dates. Check your lease or talk to your landlord before changing a real payment date.</p>
+      <noscript><p>With the sample amounts, rent on the 5th creates a $700 shortfall before payday. Rent on the 12th avoids that shortfall. Either case ends the month with $100.</p></noscript>
+      <section id="payday-puzzle" hidden aria-label="Cash-flow exercise">
+        <form id="payday-options" class="panel" autocomplete="off">
+          <fieldset>
+            <legend>When is the $900 rent due?</legend>
+            <label class="choice"><input type="radio" name="rent-day" value="5" checked> 5th, before payday</label>
+            <label class="choice"><input type="radio" name="rent-day" value="12"> 12th, after payday</label>
+          </fieldset>
+          <label for="extra-spending">Extra spending on the 20th, in dollars
+            <input id="extra-spending" type="number" min="0" max="2000" step="1" inputmode="numeric" value="0">
+          </label>
+          <p id="puzzle-error" class="feedback" role="status"></p>
+        </form>
+        <div id="puzzle-results">
+          <p class="panel" id="puzzle-summary" role="status"></p>
+          <table class="event-table">
+            <caption>Cash-flow timeline</caption>
+            <thead><tr><th scope="col">Day</th><th scope="col">Event</th><th scope="col">Balance</th></tr></thead>
+            <tbody id="puzzle-events"></tbody>
+          </table>
+          <p id="puzzle-comparison"></p>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="knowledge-heading">
+        <h2 id="knowledge-heading">Knowledge check</h2>
+        <form class="knowledge-check" hidden data-feedback="When the same amounts go in and out, changing the rent date changes the balance along the way.">
+          <fieldset>
+            <legend>What changes when the same $900 rent is due after payday?</legend>
+            <label class="choice"><input type="radio" name="answer" value="incorrect" required> The total amount of money spent this month.</label>
+            <label class="choice"><input type="radio" name="answer" value="correct" required> When money is available to pay bills.</label>
+          </fieldset>
+          <button class="button secondary" type="submit">Check my answer</button>
+          <p class="feedback" role="status"></p>
+        </form>
+        <noscript><p>The timing changes when money is available. The amount spent stays the same.</p></noscript>
+      </section>
+      <nav class="lesson-next" aria-label="Lesson navigation"><a href="/#learn">All learning areas</a><a href="/budget.html">Use the monthly budget calculator</a></nav>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> DSS Enterprises, LLC</p>
+      <nav aria-label="Footer"><a href="/#about">About</a><a href="/products.html">Products</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

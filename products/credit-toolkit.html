@@ -12,15 +12,9 @@
   <meta property="og:title" content="DIY Credit Education Toolkit — DSS Enterprises, LLC" />
   <meta property="og:description" content="Guide (PDF), dispute templates, report analysis worksheet, and a budget tracker to build healthy habits." />
   <meta property="og:url" content="https://www.dssenterprisesusa.llc/products/credit-toolkit.html" />
-  <meta property="og:image" content="/og-cover.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
 
   <!-- Stripe -->
-  <script src="https://js.stripe.com/v3"></script>
-  <script src="/assets/checkout.js?v=2"></script>
 
   <style>
     :root {
@@ -89,7 +83,9 @@
     .navlinks a:hover { color: var(--fg); border-color: rgba(197,139,43,.45); }
     .eyebrow { display: inline-block; border: 1px solid var(--stroke); border-radius: 999px; padding: 8px 14px; color: var(--muted); }
     .eyebrow:hover { border-color: rgba(197,139,43,.45); }
+    @media (max-width: 600px) { nav { flex-wrap: wrap; } }
   </style>
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <header>
@@ -100,7 +96,7 @@
           <a href="/">Home</a>
           <a href="/products.html">Products</a>
           <a href="/#services">Services</a>
-          <a href="/#contact">Contact</a>
+          <a href="/contact.html">Contact</a>
         </div>
       </nav>
     </div>
@@ -110,10 +106,10 @@
     <a href="/products.html" class="btn ghost">&larr; Back to Products</a>
     <h1>DIY Credit Education Toolkit</h1>
     <p class="lead">A practical toolkit to help you dispute report errors, understand what drives your score, and build durable budgeting habits.</p>
-    <p class="price">$47</p>
     <div style="display:flex;gap:10px;flex-wrap:wrap">
-      <button id="buy-credit" class="btn primary">Buy now — $47</button>
+      <a class="btn primary" href="/contact.html">Contact product support</a>
       <a class="btn ghost" href="/terms.html">Terms of Use</a>
+      <a class="btn ghost" href="/learn/debt-and-consumer-rights.html">Free debt collection resources</a>
     </div>
 
     <section class="card">
@@ -148,7 +144,7 @@
     <section class="card">
       <h3>FAQs</h3>
       <details><summary>How soon will I receive the files?</summary>
-        <p class="muted">You’ll get a reply with download links (PDF/DOCX/Sheets).</p>
+        <p class="muted">For access to an existing order, contact DSS with your receipt number.</p>
       </details>
       <details><summary>Can I edit the templates?</summary>
         <p class="muted">Yes, all templates are fully editable.</p>
@@ -160,20 +156,8 @@
   </main>
 
   <footer>
-    <div class="container">© <span id="year"></span> DSS Enterprises, LLC. All rights reserved.</div>
-    <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+    <div class="container">© <span id="year">2026</span> DSS Enterprises, LLC. All rights reserved.</div>
   </footer>
 
-  <script>
-    const stripe = Stripe("pk_live_51S5FCyCosND0U4N2GHkoSCSG6GtuvodFhmLiZu0d3uJRAkFTW5jBTkWJsid7FjGUcQcoIvEm0VrtAREjCIqL1T2900ttQ8reXB");
-    document.getElementById("buy-credit").addEventListener("click", () => {
-      stripe.redirectToCheckout({
-        lineItems: [{ price: "price_1S5FdiCosND0U4N2igcaeKUr", quantity: 1 }],
-        mode: "payment",
-        successUrl: "https://www.dssenterprisesusa.llc/success.html",
-        cancelUrl: "https://www.dssenterprisesusa.llc/cancel.html"
-      });
-    });
-  </script>
 </body>
 </html>

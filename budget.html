@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free monthly budget calculator | DSS Enterprises</title>
+  <meta name="description" content="Estimate monthly spending, planned savings, and how much income remains. No registration required.">
+  <link rel="canonical" href="https://www.dssenterprisesusa.llc/budget.html">
+  <link rel="stylesheet" href="/assets/education.css">
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/education.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="DSS Enterprises home"><span aria-hidden="true">DSS</span> Enterprises</a>
+      <nav aria-label="Main">
+        <a href="/#learn">Learn</a>
+        <a href="/budget.html" aria-current="page">Budget calculator</a>
+        <a href="/#services">Consulting</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap section">
+      <h1>Monthly budget calculator</h1>
+      <p class="lede">Use take-home income and monthly amounts in US dollars. Divide annual costs by 12 and include that amount under irregular costs.</p>
+      <p>Blank fields count as $0. Your entries stay in this page. No account is required.</p>
+      <noscript><p>Enable JavaScript to use the calculator, or use the <a href="https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/">CFPB budgeting worksheets</a>.</p></noscript>
+      <div class="budget-grid" id="budget-tool" hidden>
+        <form class="panel" id="budget-form" autocomplete="off">
+          <label for="income">Monthly take-home income<input id="income" name="income" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="3200"></label>
+          <fieldset><legend>Monthly spending and planned savings</legend><div class="field-grid"><label for="housing">Housing<input id="housing" name="housing" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="1200"></label><label for="utilities">Utilities and phone<input id="utilities" name="utilities" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="225"></label><label for="food">Food and groceries<input id="food" name="food" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="450"></label><label for="transport">Transportation<input id="transport" name="transport" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="275"></label><label for="health">Health and family<input id="health" name="health" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="125"></label><label for="debt">Debt payments<input id="debt" name="debt" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="250"></label><label for="personal">Personal and other spending<input id="personal" name="personal" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="125"></label><label for="irregular">Irregular costs (monthly share)<input id="irregular" name="irregular" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="75"></label><label for="savings">Planned savings<input id="savings" name="savings" type="number" min="0" max="100000000" step="0.01" inputmode="decimal" placeholder="0.00" data-sample="125"></label></div></fieldset>
+          <div class="actions"><button class="button secondary" id="budget-sample" type="button">Use sample numbers</button><button class="button secondary" type="reset">Clear all</button></div>
+          <p class="feedback" id="budget-error" role="status"></p>
+        </form>
+        <section class="monthly-example budget-result" aria-labelledby="budget-summary">
+          <h2 id="budget-summary">Monthly summary</h2>
+          <dl><div><dt>Income</dt><dd id="result-income">$0.00</dd></div><div><dt>Spending</dt><dd id="result-spending">$0.00</dd></div><div><dt>Planned savings</dt><dd id="result-savings">$0.00</dd></div><div><dt id="balance-label">Left after spending and savings</dt><dd id="result-balance">$0.00</dd></div></dl>
+          <p id="budget-status" role="status" class="visually-hidden"></p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> DSS Enterprises, LLC</p>
+      <nav aria-label="Footer"><a href="/#about">About</a><a href="/products.html">Products</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
