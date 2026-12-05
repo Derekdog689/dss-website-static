@@ -114,3 +114,22 @@ if (puzzle) {
   puzzle.hidden = false;
   renderPuzzle();
 }
+
+const inquiry = document.forms['dss-inquiry'];
+if (inquiry && !inquiry.elements.namedItem('form-name')) {
+  inquiry.querySelector('button[type="submit"]').textContent = 'Prepare email draft';
+  document.getElementById('inquiry-mode').hidden = false;
+  const draft = document.getElementById('inquiry-draft');
+  inquiry.addEventListener('input', () => draft.replaceChildren());
+  inquiry.addEventListener('submit', event => {
+    event.preventDefault();
+    const details = new FormData(inquiry);
+    const subject = 'DSS inquiry: ' + details.get('topic');
+    const body = details.get('message') + '\r\n\r\n' + details.get('name') + '\r\n' + details.get('email');
+    const link = document.createElement('a');
+    link.href = document.getElementById('inquiry-email').href
+      + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    link.textContent = 'Open draft in email app';
+    draft.replaceChildren(link);
+  });
+}

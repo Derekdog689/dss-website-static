@@ -8,6 +8,7 @@
   <link rel="canonical" href="https://www.dssenterprisesusa.llc/contact.html">
   <link rel="stylesheet" href="/assets/education.css">
   <script src="/assets/site.js" defer></script>
+  <script src="/assets/education.js" defer></script>
 
 </head>
 <body>
@@ -43,12 +44,14 @@
           </label>
           <label>How can we help? <textarea name="message" rows="5" maxlength="2000" aria-describedby="inquiry-note" required></textarea></label>
           <p id="inquiry-note">Leave out Social Security numbers, financial account details, and credit reports. See our <a href="/privacy.html">Privacy Policy</a>.</p>
+          <p id="inquiry-mode" hidden>Prepare a draft and send it using your email app.</p>
           <button class="button" type="submit">Send inquiry</button>
+          <p id="inquiry-draft" role="status" class="feedback"></p>
         </form>
         <aside class="panel">
           <h2>Direct email</h2>
           <p>Derek Steinmetz, Managing Member</p>
-          <p><a href="mailto:Derek@dssenterprisesusa.llc">Derek@dssenterprisesusa.llc</a></p>
+          <p><a id="inquiry-email" href="mailto:Derek@dssenterprisesusa.llc">Derek@dssenterprisesusa.llc</a></p>
         </aside>
       </div>
     </div>
