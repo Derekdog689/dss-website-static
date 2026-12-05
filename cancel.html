@@ -8,9 +8,6 @@
   <link rel="canonical" href="https://www.dssenterprisesusa.llc/cancel.html" />
 
   <!-- Favicons (optional if you’ve added them) -->
-  <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png" />
-  <link rel="icon" href="/assets/brand/favicon-16.png" sizes="16x16" type="image/png" />
-  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" sizes="180x180" />
 
   <style>
     :root{
@@ -47,18 +44,20 @@
     h1{font-size:clamp(28px,4.4vw,46px);line-height:1.15;margin:16px 0}
     .muted{color:var(--muted)}
     footer{border-top:1px dashed var(--stroke);margin-top:24px;padding:26px 0;color:var(--muted);font-size:14px;text-align:center}
+    @media (max-width: 600px) { nav { flex-wrap: wrap; } }
   </style>
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <header>
     <div class="container">
       <nav>
         <a href="/#top" aria-label="DSS Enterprises, LLC" style="display:flex;align-items:center;gap:12px">
-          <img src="/assets/brand/dss-header-logo.png" alt="DSS Enterprises, LLC" style="height:36px;border-radius:8px" />
+          <strong>DSS Enterprises, LLC</strong>
         </a>
         <div style="display:flex;gap:10px">
           <a class="btn ghost" href="/products.html">Products</a>
-          <a class="btn ghost" href="/#contact">Contact</a>
+          <a class="btn ghost" href="/contact.html">Contact</a>
         </div>
       </nav>
     </div>
@@ -68,8 +67,7 @@
     <div class="card">
       <h1>Checkout canceled</h1>
       <p class="muted">
-        You were not charged. If you closed the window by mistake or want to try again,
-        you can restart your purchase below.
+        If you left checkout, you can return to the product. Check your email for a Stripe receipt if you already submitted a payment.
       </p>
 
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
@@ -85,9 +83,8 @@
 
   <footer>
     <div class="container">
-      © <span id="year"></span> DSS Enterprises, LLC • All rights reserved.
+      © <span id="year">2026</span> DSS Enterprises, LLC • All rights reserved.
     </div>
   </footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 </body>
 </html>

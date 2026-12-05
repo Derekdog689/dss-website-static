@@ -12,14 +12,8 @@
   <meta property="og:title" content="Small Business Finance Dashboard — DSS Enterprises, LLC" />
   <meta property="og:description" content="Track cash flow, calculate margins, and project runway with a dynamic spreadsheet dashboard." />
   <meta property="og:url" content="https://www.dssenterprisesusa.llc/products/finance-dashboard.html" />
-  <meta property="og:image" content="/og-cover.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
 
-  <script src="https://js.stripe.com/v3"></script>
-  <script src="/assets/checkout.js?v=2"></script>
 
   <style>
     :root {
@@ -138,7 +132,9 @@
     .eyebrow:hover {
       border-color: rgba(197, 139, 43, 0.45);
     }
+    @media (max-width: 600px) { nav { flex-wrap: wrap; } }
   </style>
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <header>
@@ -149,7 +145,7 @@
           <a href="/#services">Services</a>
           <a href="/products.html" class="pill">Products</a>
           <a href="/#about">About</a>
-          <a href="/#contact">Contact</a>
+          <a href="/contact.html">Contact</a>
         </div>
       </nav>
     </div>
@@ -160,9 +156,8 @@
       <a href="/products.html" class="btn ghost">← Back to Products</a>
       <h1>Small Business Finance Dashboard</h1>
       <p class="lead">Track cash flow, calculate margins, and project runway with a dynamic spreadsheet dashboard designed for small businesses and solo founders.</p>
-      <p class="price">$47</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
-        <button id="buy-finance" class="btn primary">Buy now — $47</button>
+        <a class="btn primary" href="/contact.html">Contact product support</a>
         <a class="btn ghost" href="/terms.html">Terms of Use</a>
       </div>
     </div>
@@ -214,13 +209,7 @@
   </main>
 
   <footer>
-    <div class="container">© <span id="year"></span> DSS Enterprises, LLC. All rights reserved.</div>
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <div class="container">© <span id="year">2026</span> DSS Enterprises, LLC. All rights reserved.</div>
   </footer>
-  <script>
-    document.getElementById('buy-finance').addEventListener('click', function () {
-      redirectToCheckout('price_1S5Fq1CosND0U4N23Jnukoke');
-    });
-  </script>
 </body>
 </html>
